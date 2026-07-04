@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "8uQUd/fBZVM=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Admin\\Desktop\\Project\\ContainerManager\\ContainerManager\\ContainerManager.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Admin\\.nuget\\packages\\system.net.http.json\\8.0.1\\system.net.http.json.8.0.1.nupkg.sha512"
+  ],
+  "logs": []
+}

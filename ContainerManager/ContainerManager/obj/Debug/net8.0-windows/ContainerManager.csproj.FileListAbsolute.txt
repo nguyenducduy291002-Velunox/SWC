@@ -1,0 +1,16 @@
+C:\Users\Admin\Desktop\Project\ContainerManager\ContainerManager\bin\Debug\net8.0-windows\ContainerManager.exe
+C:\Users\Admin\Desktop\Project\ContainerManager\ContainerManager\bin\Debug\net8.0-windows\ContainerManager.deps.json
+C:\Users\Admin\Desktop\Project\ContainerManager\ContainerManager\bin\Debug\net8.0-windows\ContainerManager.runtimeconfig.json
+C:\Users\Admin\Desktop\Project\ContainerManager\ContainerManager\bin\Debug\net8.0-windows\ContainerManager.dll
+C:\Users\Admin\Desktop\Project\ContainerManager\ContainerManager\bin\Debug\net8.0-windows\ContainerManager.pdb
+C:\Users\Admin\Desktop\Project\ContainerManager\ContainerManager\obj\Debug\net8.0-windows\ContainerManager.Forms.MainForm.resources
+C:\Users\Admin\Desktop\Project\ContainerManager\ContainerManager\obj\Debug\net8.0-windows\ContainerManager.csproj.GenerateResource.cache
+C:\Users\Admin\Desktop\Project\ContainerManager\ContainerManager\obj\Debug\net8.0-windows\ContainerManager.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Desktop\Project\ContainerManager\ContainerManager\obj\Debug\net8.0-windows\ContainerManager.AssemblyInfoInputs.cache
+C:\Users\Admin\Desktop\Project\ContainerManager\ContainerManager\obj\Debug\net8.0-windows\ContainerManager.AssemblyInfo.cs
+C:\Users\Admin\Desktop\Project\ContainerManager\ContainerManager\obj\Debug\net8.0-windows\ContainerManager.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\Project\ContainerManager\ContainerManager\obj\Debug\net8.0-windows\ContainerManager.dll
+C:\Users\Admin\Desktop\Project\ContainerManager\ContainerManager\obj\Debug\net8.0-windows\refint\ContainerManager.dll
+C:\Users\Admin\Desktop\Project\ContainerManager\ContainerManager\obj\Debug\net8.0-windows\ContainerManager.pdb
+C:\Users\Admin\Desktop\Project\ContainerManager\ContainerManager\obj\Debug\net8.0-windows\ContainerManager.genruntimeconfig.cache
+C:\Users\Admin\Desktop\Project\ContainerManager\ContainerManager\obj\Debug\net8.0-windows\ref\ContainerManager.dll
